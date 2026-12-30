@@ -1,0 +1,9 @@
+/iso/
+/extracted/
+/decomp/
+/game/
+/build/
+/wrapper/build/
+/dist/
+/scratch/
+__pycache__/
